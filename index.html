@@ -1,0 +1,287 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>My Portfolio</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Favicon (optional) -->
+    <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+</head>
+<body>
+    <!-- NAV -->
+    <header>
+        <nav id="navbar" class="nav">
+            <div class="nav-container">
+                <!-- Logo -->
+                <a class="logo" href="#hero">Ron<span class="logo-accent">.</span>Manaoat</a>
+
+                <!-- Hamburger Menu Button (added for mobile) -->
+                <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+
+                <!-- Navigation links -->
+                <ul class="nav-links" id="nav-links" aria-label="Primary navigation">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section id="hero" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content container">
+            <div class="hero-left">
+               <h1>Hello, I'm <span id="typed" class="highlight">Ron Manaoat</span></h1>
+                <p class="hero-subtitle"> A passionate IT student from <span class="highlight">Universidad de Dagupan</span>, eager to learn and grow in web development.</p>
+                <div class="hero-ctas">
+                    <a class="cta-button" href="#projects">View My Work</a>
+                    <a class="cta-ghost" href="#contact">Let's Talk</a>
+                </div>
+            </div>
+
+            <div class="hero-right">
+                <!-- Circular profile placeholder -->
+                <div class="profile-plate">
+                    <div class="profile-ring">
+                        <img src="profile.png" alt="Profile photo">
+                    </div>
+                    <div class="profile-badge">IT Student</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Decorative floats -->
+        <div class="floating-elements" aria-hidden="true">
+            <div class="float float-1"></div>
+            <div class="float float-2"></div>
+            <div class="float float-3"></div>
+            <div class="float float-4"></div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about">
+        <div class="container glass">
+            <h2>About Me</h2>
+            <p>A passionate and motivated second-year IT student from Universidad de Dagupan, eager to deepen his knowledge and skills in coding and software development. Continuously exploring new technologies, tools, and programming languages, he strives to build a strong foundation in both front-end and back-end development. With a growing enthusiasm for creating functional, user-friendly applications, he is committed to learning, improving, and becoming a well-rounded developer..</p>
+            <br>
+            <ul class="personal-info">
+                <li><strong>Name:</strong> Ron Eleazer Giovanni A. Manaoat</li>
+                <li><strong>Date of Birth:</strong> March 16, 2006</li>
+                <li><strong>Address:</strong> Tandoc st. 315 Domalandan East, Lingayen, Pangasinan, Philippines</li>
+                <li><strong>Zip Code:</strong> 2410</li>
+                <li><strong>Email:</strong> <a href="mailto:ronmanaoat@gmail.com">ronmanaoat@gmail.com</a></li>
+                <li><strong>Phone:</strong> +63 963 901 7359</li>
+                <li><strong>GitHub:</strong> <a href="https://github.com/ronmanaoat" target="_blank">github.com/ronmanaoat</a></li>
+            </ul>
+        </div>
+    </section>
+<!-- EDUCATION -->
+<section id="education" class="section education">
+    <div class="container">
+        <h2>Education Background</h2>
+
+        <div class="education-grid">
+            <div class="edu-card glass">
+                <h3>Primary Education</h3>
+                <p class="edu-year">2012 – 2018</p>
+                <p class="edu-desc">St. Columbans Institute</p>
+            </div>
+
+            <div class="edu-card glass">
+                <h3>Secondary Education</h3>
+                <p class="edu-year">2018 – 2022</p>
+                <p class="edu-desc">St. Columbans Institute</p>
+            </div>
+
+            <div class="edu-card glass">
+                <h3>Senior High School (Grade 11–12)</h3>
+                <p class="edu-year">2022 – 2024</p>
+                <p class="edu-desc">St. Columbans Institute</p>
+            </div>
+
+            <div class="edu-card glass">
+                <h3>College</h3>
+                <p class="edu-year">2024 – Present</p>
+                <p class="edu-desc">Bachelor of Science in Information Technology<br>Universidad de Dagupan</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section skills">
+        <div class="container">
+            <h2>Skills</h2>
+
+            <div class="skills-grid" aria-hidden="false">
+                <!-- Each skill has data-percent attribute used to animate the bar -->
+                <div class="skill-card">
+                    <div class="skill-head">
+                        <span class="skill-name">HTML</span>
+                        <span class="skill-percent" data-target="20">0%</span>
+                    </div>
+                    <div class="skill-track">
+                        <div class="skill-bar" data-percent="20"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-head">
+                        <span class="skill-name">CSS</span>
+                        <span class="skill-percent" data-target="32">0%</span>
+                    </div>
+                    <div class="skill-track">
+                        <div class="skill-bar" data-percent="32"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-head">
+                        <span class="skill-name">JavaScript</span>
+                        <span class="skill-percent" data-target="58">0%</span>
+                    </div>
+                    <div class="skill-track">
+                        <div class="skill-bar" data-percent="58"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-head">
+                        <span class="skill-name">PHP</span>
+                        <span class="skill-percent" data-target="55">0%</span>
+                    </div>
+                    <div class="skill-track">
+                        <div class="skill-bar" data-percent="55"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-head">
+                        <span class="skill-name">Java</span>
+                        <span class="skill-percent" data-target="40">0%</span>
+                    </div>
+                    <div class="skill-track">
+                        <div class="skill-bar" data-percent="40"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section projects">
+        <div class="container">
+            <h2>Projects</h2>
+
+            <div class="projects-grid">
+                <article class="project-card" tabindex="0">
+                    <div class="project-media">
+                        <img src="https://source.unsplash.com/800x600/?web,design" alt="E-Commerce Site">
+                        <div class="project-shine"></div>
+                    </div>
+                    <div class="project-info">
+                        <h3>E-Commerce Site</h3>
+                        <p>A responsive e-commerce platform built with React and Node.js.</p>
+                        <a class="project-link" href="#">View Project</a>
+                    </div>
+                </article>
+
+                <article class="project-card" tabindex="0">
+                    <div class="project-media">
+                        <img src="https://source.unsplash.com/800x600/?app,mobile" alt="Mobile App">
+                        <div class="project-shine"></div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Mobile App</h3>
+                        <p>A cross-platform mobile app using React Native.</p>
+                        <a class="project-link" href="#">View Project</a>
+                    </div>
+                </article>
+
+                <article class="project-card" tabindex="0">
+                    <div class="project-media">
+                        <img src="https://source.unsplash.com/800x600/?portfolio,website" alt="Portfolio Website">
+                        <div class="project-shine"></div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Portfolio Website</h3>
+                        <p>A modern portfolio site with animations and responsiveness.</p>
+                        <a class="project-link" href="#">View Project</a>
+                    </div>
+                </article>
+
+                <article class="project-card" tabindex="0">
+                    <div class="project-media">
+                        <img src="https://source.unsplash.com/800x600/?dashboard,data" alt="Data Dashboard">
+                        <div class="project-shine"></div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Data Dashboard</h3>
+                        <p>An interactive dashboard using D3.js for data visualization.</p>
+                        <a class="project-link" href="#">View Project</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+        <div class="container glass">
+            <h2>Contact</h2>
+            <form class="contact-form" action="" method="post">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" placeholder="Your Message" required style="height: 120px;"></textarea>
+                <button type="submit" class="btn-primary">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+<footer class="footer">
+    <div class="footer-glow"></div>
+
+    <div class="footer-inner">
+
+        <div class="footer-name">
+            <h3>Ron Eleazer Giovanni A. Manaoat</h3>
+            <p class="footer-tagline">Full Stack Developer • Portfolio Website</p>
+        </div>
+
+        <div class="footer-socials">
+            <a href="https://github.com/ronmanaoat" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="mailto:ronmanaoat@gmail.com"><i class="fas fa-envelope"></i></a>
+            <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+            <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© <span id="year"></span> All Rights Reserved.</p>
+        </div>
+    </div>
+</footer>
+
+    <!-- Main JS -->
+    <script src="main.js"></script>
+</body>
+</html>
